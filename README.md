@@ -2,13 +2,11 @@
 
 Überträgt deutsche Schachnotation ins PGN Format.
 
-Ausführbare .exe Datei liegt im Hauptordner, ansonsten sind alle fürs eigenständige Kompilieren nötigen dependencies im pyproject.toml gelistet.
-
 **Beschreibung:**
 
 Input kann über manuelle Eingabe, copy/paste oder durch drag&drop einer Textdatei in das obere Textfeld erfolgen.
 
-Die Schaltfläche "Konvertieren" überträgt dann deutsche Notation ins PGN Format
+Die Schaltfläche "Konvertieren" überträgt dann deutsche Notation ins PGN Format.
 
 Die Ausgabe erfolgt im zweiten Textfeld.
 
